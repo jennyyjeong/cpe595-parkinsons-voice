@@ -1,0 +1,9 @@
+method,accuracy,accuracy 95%,AUC 95%,wav2vec minus this,P(wav2vec better)
+always HC,0.568,0.57 to 0.57,0.50 to 0.50,0.14 to 0.38,1.0
+shortcut rule,0.73,0.62 to 0.84,0.57 to 0.82,-0.05 to 0.24,0.88
+pitch only (1),0.676,0.54 to 0.81,0.48 to 0.87,0.00 to 0.32,0.97
+classic (17),0.703,0.54 to 0.84,0.51 to 0.89,0.00 to 0.27,0.96
+classic (32),0.73,0.57 to 0.86,0.50 to 0.89,-0.03 to 0.24,0.93
+wav2vec (768),0.838,0.70 to 0.95,0.70 to 0.98,,
+early fusion (800),0.811,0.68 to 0.92,0.65 to 0.98,0.00 to 0.08,0.64
+late fusion,0.811,0.68 to 0.92,0.62 to 0.97,-0.05 to 0.14,0.62
